@@ -1,0 +1,123 @@
+[debug] [2025-11-06T04:01:12.760Z] ----------------------------------------------------------------------
+[debug] [2025-11-06T04:01:12.762Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\vucha_2pf78bb\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js emulators:start
+[debug] [2025-11-06T04:01:12.762Z] CLI Version:   14.19.1
+[debug] [2025-11-06T04:01:12.762Z] Platform:      win32
+[debug] [2025-11-06T04:01:12.762Z] Node Version:  v22.17.1
+[debug] [2025-11-06T04:01:12.763Z] Time:          Thu Nov 06 2025 09:31:12 GMT+0530 (India Standard Time)
+[debug] [2025-11-06T04:01:12.763Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-06T04:01:12.947Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-06T04:01:12.947Z] > authorizing via signed-in user (jyothikavucha1999@gmail.com)
+[debug] [2025-11-06T04:01:13.033Z] java version "21.0.7" 2025-04-15 LTS
+
+[debug] [2025-11-06T04:01:13.034Z] Java(TM) SE Runtime Environment (build 21.0.7+8-LTS-245)
+Java HotSpot(TM) 64-Bit Server VM (build 21.0.7+8-LTS-245, mixed mode, sharing)
+
+[debug] [2025-11-06T04:01:13.074Z] Parsed Java major version: 21
+[info] i  emulators: Starting emulators: auth, functions, firestore, storage, extensions {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: auth, functions, firestore, storage, extensions"}}
+[debug] [2025-11-06T04:01:13.078Z] Checked if tokens are valid: true, expires at: 1762404965280
+[debug] [2025-11-06T04:01:13.078Z] Checked if tokens are valid: true, expires at: 1762404965280
+[debug] [2025-11-06T04:01:13.080Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/fedf-ps25-6e3da [none]
+[debug] [2025-11-06T04:01:14.772Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/fedf-ps25-6e3da 200
+[debug] [2025-11-06T04:01:14.773Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/fedf-ps25-6e3da {"projectNumber":"27056391672","projectId":"fedf-ps25-6e3da","lifecycleState":"ACTIVE","name":"fedf-ps25","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-09-21T05:55:52.355047Z"}
+[debug] [2025-11-06T04:01:14.795Z] [logging] Logging Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.795Z] [auth] Authentication Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.795Z] [firestore] Firestore Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.795Z] [firestore.websocket] websocket server for firestore only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.795Z] [storage] Storage Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.796Z] assigned listening specs for emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"storage":[{"address":"127.0.0.1","family":"IPv4","port":9199}]},"metadata":{"message":"assigned listening specs for emulators"}}
+[debug] [2025-11-06T04:01:14.803Z] Emulator locator file path: C:\Users\VUCHA_~1\AppData\Local\Temp\hub-fedf-ps25-6e3da.json
+[debug] [2025-11-06T04:01:14.804Z] [hub] writing locator at C:\Users\VUCHA_~1\AppData\Local\Temp\hub-fedf-ps25-6e3da.json
+[debug] [2025-11-06T04:01:14.816Z] [Extensions] Started Extensions emulator, this is a noop.
+[debug] [2025-11-06T04:01:14.825Z] [functions] Functions Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.826Z] [eventarc] Eventarc Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.826Z] [tasks] Cloud Tasks Emulator only supports listening on one address (127.0.0.1). Not listening on ::1
+[debug] [2025-11-06T04:01:14.826Z] late-assigned ports for functions and eventarc emulators {"user":{"hub":[{"address":"127.0.0.1","family":"IPv4","port":4400},{"address":"::1","family":"IPv6","port":4400}],"ui":[{"address":"127.0.0.1","family":"IPv4","port":4000},{"address":"::1","family":"IPv6","port":4000}],"logging":[{"address":"127.0.0.1","family":"IPv4","port":4500}],"auth":[{"address":"127.0.0.1","family":"IPv4","port":9099}],"firestore":[{"address":"127.0.0.1","family":"IPv4","port":8080}],"firestore.websocket":[{"address":"127.0.0.1","family":"IPv4","port":9150}],"storage":[{"address":"127.0.0.1","family":"IPv4","port":9199}],"functions":[{"address":"127.0.0.1","family":"IPv4","port":5001}],"eventarc":[{"address":"127.0.0.1","family":"IPv4","port":9299}],"tasks":[{"address":"127.0.0.1","family":"IPv4","port":9499}]},"metadata":{"message":"late-assigned ports for functions and eventarc emulators"}}
+[warn] !  functions: The following emulators are not running, calls to these services from the Functions emulator will affect production: apphosting, database, hosting, pubsub, dataconnect {"metadata":{"emulator":{"name":"functions"},"message":"The following emulators are not running, calls to these services from the Functions emulator will affect production: \u001b[1mapphosting, database, hosting, pubsub, dataconnect\u001b[22m"}}
+[debug] [2025-11-06T04:01:15.036Z] defaultcredentials: writing to file C:\Users\vucha_2pf78bb\AppData\Roaming\firebase\jyothikavucha1999_gmail_com_application_default_credentials.json
+[debug] [2025-11-06T04:01:15.038Z] Setting GAC to C:\Users\vucha_2pf78bb\AppData\Roaming\firebase\jyothikavucha1999_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\vucha_2pf78bb\\AppData\\Roaming\\firebase\\jyothikavucha1999_gmail_com_application_default_credentials.json"}}
+[debug] [2025-11-06T04:01:15.039Z] Checked if tokens are valid: true, expires at: 1762404965280
+[debug] [2025-11-06T04:01:15.039Z] Checked if tokens are valid: true, expires at: 1762404965280
+[debug] [2025-11-06T04:01:15.039Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fedf-ps25-6e3da/adminSdkConfig [none]
+[debug] [2025-11-06T04:01:15.885Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fedf-ps25-6e3da/adminSdkConfig 200
+[debug] [2025-11-06T04:01:15.885Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fedf-ps25-6e3da/adminSdkConfig {"projectId":"fedf-ps25-6e3da","storageBucket":"fedf-ps25-6e3da.firebasestorage.app"}
+[debug] [2025-11-06T04:01:15.911Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2025-11-06T04:01:15.911Z] Ignoring unsupported arg: single_project_mode_error {"metadata":{"emulator":{"name":"firestore"},"message":"Ignoring unsupported arg: single_project_mode_error"}}
+[debug] [2025-11-06T04:01:15.912Z] Starting Firestore Emulator with command {"binary":"java","args":["-Dgoogle.cloud_firestore.debug_log_level=FINE","-Duser.language=en","-jar","C:\\Users\\vucha_2pf78bb\\.cache\\firebase\\emulators\\cloud-firestore-emulator-v1.19.8.jar","--host","127.0.0.1","--port",8080,"--websocket_port",9150,"--project_id","fedf-ps25-6e3da","--rules","C:\\Users\\vucha_2pf78bb\\OneDrive\\Desktop\\FEDF-203\\fedf-ps25\\firestore.rules","--single_project_mode",true,"--functions_emulator","127.0.0.1:5001"],"optionalArgs":["port","webchannel_port","host","rules","websocket_port","functions_emulator","seed_from_export","project_id","single_project_mode"],"joinArgs":false,"shell":false,"port":8080} {"metadata":{"emulator":{"name":"firestore"},"message":"Starting Firestore Emulator with command {\"binary\":\"java\",\"args\":[\"-Dgoogle.cloud_firestore.debug_log_level=FINE\",\"-Duser.language=en\",\"-jar\",\"C:\\\\Users\\\\vucha_2pf78bb\\\\.cache\\\\firebase\\\\emulators\\\\cloud-firestore-emulator-v1.19.8.jar\",\"--host\",\"127.0.0.1\",\"--port\",8080,\"--websocket_port\",9150,\"--project_id\",\"fedf-ps25-6e3da\",\"--rules\",\"C:\\\\Users\\\\vucha_2pf78bb\\\\OneDrive\\\\Desktop\\\\FEDF-203\\\\fedf-ps25\\\\firestore.rules\",\"--single_project_mode\",true,\"--functions_emulator\",\"127.0.0.1:5001\"],\"optionalArgs\":[\"port\",\"webchannel_port\",\"host\",\"rules\",\"websocket_port\",\"functions_emulator\",\"seed_from_export\",\"project_id\",\"single_project_mode\"],\"joinArgs\":false,\"shell\":false,\"port\":8080}"}}
+[info] i  firestore: Firestore Emulator logging to firestore-debug.log {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator logging to \u001b[1mfirestore-debug.log\u001b[22m"}}
+[info] +  firestore: Firestore Emulator UI websocket is running on 9150. {"metadata":{"emulator":{"name":"firestore"},"message":"Firestore Emulator UI websocket is running on 9150."}}
+[debug] [2025-11-06T04:01:22.152Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"storage"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2025-11-06T04:01:22.955Z] Temp file directory for storage emulator: C:\Users\VUCHA_~1\AppData\Local\Temp/firebase/storage/blobs {"metadata":{"emulator":{"name":"storage"},"message":"Temp file directory for storage emulator: C:\\Users\\VUCHA_~1\\AppData\\Local\\Temp/firebase/storage/blobs"}}
+[debug] [2025-11-06T04:01:22.962Z] [Extensions] Connecting Extensions emulator, this is a noop.
+[info] i  functions: Watching "C:\Users\vucha_2pf78bb\OneDrive\Desktop\FEDF-203\fedf-ps25\functions" for Cloud Functions... {"metadata":{"emulator":{"name":"functions"},"message":"Watching \"C:\\Users\\vucha_2pf78bb\\OneDrive\\Desktop\\FEDF-203\\fedf-ps25\\functions\" for Cloud Functions..."}}
+[debug] [2025-11-06T04:01:22.967Z] Validating nodejs source
+[warn] !  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory. 
+[debug] [2025-11-06T04:01:25.204Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "lint": "eslint .",
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.6.0",
+    "firebase-functions": "^6.0.1"
+  },
+  "devDependencies": {
+    "eslint": "^8.15.0",
+    "eslint-config-google": "^0.14.0",
+    "firebase-functions-test": "^3.1.0"
+  },
+  "private": true
+}
+[debug] [2025-11-06T04:01:25.205Z] Building nodejs source
+[debug] [2025-11-06T04:01:25.205Z] Failed to find version of module node: reached end of search path C:\Users\vucha_2pf78bb\OneDrive\Desktop\FEDF-203\fedf-ps25\functions\node_modules
+[info] +  functions: Using node@22 from host. 
+[debug] [2025-11-06T04:01:25.208Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-11-06T04:01:25.219Z] Found firebase-functions binary at 'C:\Users\vucha_2pf78bb\OneDrive\Desktop\FEDF-203\fedf-ps25\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8934
+
+[debug] [2025-11-06T04:01:25.830Z] Got response from /__/functions.yaml {"endpoints":{},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}
+[debug] [2025-11-06T04:01:29.878Z] defaultcredentials: writing to file C:\Users\vucha_2pf78bb\AppData\Roaming\firebase\jyothikavucha1999_gmail_com_application_default_credentials.json
+[debug] [2025-11-06T04:01:29.879Z] Setting GAC to C:\Users\vucha_2pf78bb\AppData\Roaming\firebase\jyothikavucha1999_gmail_com_application_default_credentials.json {"metadata":{"emulator":{"name":"functions"},"message":"Setting GAC to C:\\Users\\vucha_2pf78bb\\AppData\\Roaming\\firebase\\jyothikavucha1999_gmail_com_application_default_credentials.json"}}
+[info] +  functions: Loaded functions definitions from source: . {"metadata":{"emulator":{"name":"functions"},"message":"Loaded functions definitions from source: ."}}
+[debug] [2025-11-06T04:01:29.888Z] Could not find VSCode notification endpoint: FetchError: request to http://localhost:40001/vscode/notify failed, reason: . If you are not running the Firebase Data Connect VSCode extension, this is expected and not an issue.
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+│ i  View Emulator UI at http://127.0.0.1:4000/               │
+└─────────────────────────────────────────────────────────────┘
+
+┌────────────────┬────────────────┬──────────────────────────────────┐
+│ Emulator       │ Host:Port      │ View in Emulator UI              │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Authentication │ 127.0.0.1:9099 │ http://127.0.0.1:4000/auth       │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Functions      │ 127.0.0.1:5001 │ http://127.0.0.1:4000/functions  │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Firestore      │ 127.0.0.1:8080 │ http://127.0.0.1:4000/firestore  │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Storage        │ 127.0.0.1:9199 │ http://127.0.0.1:4000/storage    │
+├────────────────┼────────────────┼──────────────────────────────────┤
+│ Extensions     │ 127.0.0.1:5001 │ http://127.0.0.1:4000/extensions │
+└────────────────┴────────────────┴──────────────────────────────────┘
+  Emulator Hub host: 127.0.0.1 port: 4400
+  Other reserved ports: 4500, 9150
+┌─────────────────────────┬───────────────┬─────────────────────┐
+│ Extension Instance Name │ Extension Ref │ View in Emulator UI │
+└─────────────────────────┴───────────────┴─────────────────────┘
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[debug] [2025-11-06T04:01:34.973Z] Checked if tokens are valid: true, expires at: 1762404965280
+[debug] [2025-11-06T04:01:34.973Z] Checked if tokens are valid: true, expires at: 1762404965280
+[debug] [2025-11-06T04:01:34.974Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/fedf-ps25-6e3da/adminSdkConfig [none]
+[debug] [2025-11-06T04:01:35.859Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/fedf-ps25-6e3da/adminSdkConfig 200
+[debug] [2025-11-06T04:01:35.859Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/fedf-ps25-6e3da/adminSdkConfig {"projectId":"fedf-ps25-6e3da","storageBucket":"fedf-ps25-6e3da.firebasestorage.app"}
